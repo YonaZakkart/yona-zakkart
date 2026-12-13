@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="AgroAlerta Morazán: prevención de riesgos agrícolas por distrito" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>AgroAlerta Morazán — portada</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#0b2a2e"/>
+      <stop offset="1" stop-color="#064e3b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#059669" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#059669" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="logo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#059669"/>
+      <stop offset="1" stop-color="#1f5f75"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6ee7b7"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="sombra" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+    <filter id="sombraSuave" x="-20%" y="-30%" width="140%" height="180%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+    <clipPath id="barraClip"><rect x="732" y="204" width="436" height="18" rx="9"/></clipPath>
+  </defs>
+
+  <style>
+    text { font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+  </style>
+
+  <!-- Fondo -->
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+
+  <!-- Curvas de nivel (relieve) -->
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1.5">
+    <path d="M-40 520 C 180 460 300 580 520 530 S 860 440 1320 520"/>
+    <path d="M-40 560 C 200 500 320 620 540 570 S 880 480 1320 560"/>
+    <path d="M-40 600 C 220 540 340 660 560 610 S 900 520 1320 600"/>
+    <path d="M-40 640 C 240 580 360 700 580 650 S 920 560 1320 640"/>
+    <path d="M-40 480 C 160 420 280 540 500 490 S 840 400 1320 480"/>
+    <path d="M-40 440 C 140 380 260 500 480 450 S 820 360 1320 440"/>
+  </g>
+
+  <!-- Gotas de lluvia -->
+  <g stroke="#6ee7b7" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round">
+    <path d="M610 50 l-10 26"/><path d="M660 24 l-10 26"/><path d="M560 96 l-10 26"/>
+    <path d="M1232 36 l-10 26"/><path d="M1190 18 l-10 26"/><path d="M1252 100 l-10 26"/>
+  </g>
+
+  <!-- Logo (logo-mark.svg escalado) -->
+  <g transform="translate(76 80) scale(1.9)">
+    <path d="M26 62C20 56 8 44 8 32a18 18 0 0 1 36 0c0 12-12 24-18 30z" fill="url(#logo)"/>
+    <circle cx="26" cy="32" r="12" fill="#fff"/>
+    <path d="M26 41V32" stroke="#047857" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+    <path d="M26 33c-6 0-9-4-9-8 5 0 9 3 9 8z" fill="#047857"/>
+    <path d="M26 33c0-7 3-11 9-12 1 6-3 12-9 12z" fill="#059669"/>
+    <circle cx="46" cy="13" r="3" fill="#34d399"/>
+    <path d="M46 6a7 7 0 0 1 7 7M46 1a12 12 0 0 1 12 12" stroke="#34d399" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+  </g>
+  <text x="206" y="134" font-size="26" font-weight="800" fill="#ffffff" letter-spacing="0.2">AgroAlerta</text>
+  <text x="206" y="162" font-size="16" font-weight="600" fill="#6ee7b7" letter-spacing="3">MORAZÁN</text>
+
+  <!-- Frase y traducción -->
+  <text x="80" y="300" font-size="46" font-weight="800" fill="#ffffff">Prevención de riesgos</text>
+  <text x="80" y="358" font-size="46" font-weight="800" fill="url(#title)">agrícolas por distrito</text>
+  <text x="80" y="402" font-size="22" font-weight="500" fill="#94a3b8" font-style="italic">Agricultural risk prevention by district</text>
+
+  <!-- Descripción -->
+  <rect x="80" y="440" width="48" height="4" rx="2" fill="#34d399"/>
+  <text x="80" y="486" font-size="19" font-weight="500" fill="#cbd5e1">Decisiones de siembra basadas en la viabilidad de</text>
+  <text x="80" y="514" font-size="19" font-weight="500" fill="#cbd5e1">cultivo (CENTA) y el clima real de cada distrito.</text>
+
+  <!-- Tarjeta tipo dashboard (centrada verticalmente) -->
+  <g transform="translate(0 -35)">
+    <g filter="url(#sombra)">
+      <rect x="700" y="110" width="500" height="490" rx="24" fill="#ffffff"/>
+    </g>
+    <rect x="700" y="110" width="500" height="64" rx="24" fill="#f8fafc"/>
+    <rect x="700" y="150" width="500" height="24" fill="#f8fafc"/>
+    <line x1="700" y1="174" x2="1200" y2="174" stroke="#e2e8f0"/>
+
+    <circle cx="750" cy="142" r="14" fill="#d1fae5"/>
+    <path d="M750 150v-8" stroke="#047857" stroke-width="2" stroke-linecap="round"/>
+    <path d="M750 143c-5 0-7-3-7-6 4 0 7 2 7 6z" fill="#047857"/>
+    <path d="M750 143c0-5 2-8 7-9 1 5-2 9-7 9z" fill="#059669"/>
+    <text x="776" y="148" font-size="17" font-weight="700" fill="#0f172a">Viabilidad de cultivo</text>
+
+    <text x="732" y="194" font-size="13" font-weight="600" fill="#64748b">Chilanga · Maíz</text>
+
+    <!-- Barra apilada: Bajo 33.7 / Medio 46.3 / Alto 19.9 -->
+    <rect x="732" y="204" width="436" height="18" rx="9" fill="#e2e8f0"/>
+    <g clip-path="url(#barraClip)">
+      <rect x="732" y="204" width="147" height="18" fill="#dc2626"/>
+      <rect x="879" y="204" width="202" height="18" fill="#d97706"/>
+      <rect x="1081" y="204" width="87" height="18" fill="#16a34a"/>
+    </g>
+
+    <g font-size="14">
+      <circle cx="738" cy="252" r="6" fill="#dc2626"/>
+      <text x="754" y="257" font-weight="500" fill="#0f172a">Bajo</text>
+      <text x="1168" y="257" font-weight="700" fill="#0f172a" text-anchor="end">33.7 %</text>
+      <circle cx="738" cy="280" r="6" fill="#d97706"/>
+      <text x="754" y="285" font-weight="500" fill="#0f172a">Medio</text>
+      <text x="1168" y="285" font-weight="700" fill="#0f172a" text-anchor="end">46.3 %</text>
+      <circle cx="738" cy="308" r="6" fill="#16a34a"/>
+      <text x="754" y="313" font-weight="500" fill="#0f172a">Alto</text>
+      <text x="1168" y="313" font-weight="700" fill="#0f172a" text-anchor="end">19.9 %</text>
+    </g>
+    <line x1="732" y1="334" x2="1168" y2="334" stroke="#e2e8f0" stroke-dasharray="4 4"/>
+
+    <!-- Condición climática -->
+    <rect x="732" y="350" width="200" height="32" rx="16" fill="#f0fdf4" stroke="#bbf7d0"/>
+    <g transform="translate(748 358)" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 14h10a4 4 0 0 0 .5-8A5.5 5.5 0 0 0 4 7.5 3.3 3.3 0 0 0 4 14z" transform="scale(.9)"/>
+    </g>
+    <text x="772" y="371" font-size="13" font-weight="700" fill="#16a34a">Invierno aceptable</text>
+
+    <!-- Semáforo -->
+    <rect x="732" y="398" width="436" height="84" rx="12" fill="#dcfce7" stroke="#16a34a"/>
+    <circle cx="758" cy="428" r="7" fill="#16a34a"/>
+    <text x="776" y="433" font-size="16" font-weight="800" fill="#0f172a">Riesgo bajo</text>
+    <text x="776" y="456" font-size="13" font-weight="500" fill="#334155">Condición favorable; seguimiento normal.</text>
+    <text x="776" y="473" font-size="11.5" font-weight="500" fill="#64748b">Referencia distrital, no veredicto sobre la parcela.</text>
+
+    <!-- Métricas -->
+    <rect x="732" y="498" width="212" height="76" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="748" y="522" font-size="12" font-weight="600" fill="#64748b">Producción estimada</text>
+    <text x="748" y="556" font-size="24" font-weight="800" fill="#0f172a">58.22 qq</text>
+    <rect x="956" y="498" width="212" height="76" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="972" y="522" font-size="12" font-weight="600" fill="#64748b">Ingreso estimado</text>
+    <text x="972" y="556" font-size="24" font-weight="800" fill="#059669">$1 789.68</text>
+
+    <!-- Chip flotante: semáforo -->
+    <g filter="url(#sombraSuave)">
+      <rect x="640" y="226" width="116" height="48" rx="24" fill="#0f172a" stroke="#34d399" stroke-opacity="0.5"/>
+    </g>
+    <circle cx="668" cy="250" r="8" fill="#16a34a"/>
+    <circle cx="694" cy="250" r="8" fill="#d97706" fill-opacity="0.35"/>
+    <circle cx="720" cy="250" r="8" fill="#dc2626" fill-opacity="0.35"/>
+
+    <!-- Chip flotante: alerta de clima -->
+    <g filter="url(#sombraSuave)">
+      <rect x="1070" y="86" width="180" height="46" rx="23" fill="#fef3c7" stroke="#d97706"/>
+    </g>
+    <circle cx="1096" cy="109" r="7" fill="#d97706"/>
+    <text x="1112" y="114" font-size="14" font-weight="800" fill="#92400e">Alerta de clima</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1Y2UyOTA3Yy01N2FlLTQ0NGUtODNjNC1kODU4NDNjNThlNWQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNzEv1PKo4d7OM42KmMyYrYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2ZDZkNmIxNi1mMDg4LTRlOTYtYjk2ZC1kNzMxYWU1ZjIyYzZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoXscJzzu21lPABlikVncWYgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggemPCr0RIeL0B8Ty6ZbYifIidqDUIqs4sHOqtTUfWFlGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaOdY33yQK+VrQfpBVDGyYskAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIElU8nD7b6AvUlv8mEi2Xj1iUXoDm5e6CTbJML+pnOa0ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSGtZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjVjZTI5MDdjLTU3YWUtNDQ0ZS04M2M0LWQ4NTg0M2M1OGU1ZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmM4ZGE5NzUwLWY5YzItNDZhOS05ZDU5LTMyMzlkM2ZkYjhlMXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB6Y8KvREh4vQHxPLpltiJ8iJ2oNQiqziwc6q1NR9YWUaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggqzchQFmkCDm2POh3JbMfjN83ytQ05ngrKO1MPaZg8LCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg5mo6vKMnIuRxmTXRABFroJU/Ij5TP+N949L8ucyP8CF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMn0knFvTUEUanhClyoyjv3DnRAWAgV0ljbxhUNVPJWqZfrrjJ0wHicUL+9N4VYVCiqKsnx/ve++yaD48db6Mi0=</c2pa:manifest></metadata></svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="40" viewBox="0 0 132 40" role="img" aria-label="UNIVO">
+  <title>UNIVO</title>
+  <g fill="none" stroke="#e8ebf2" stroke-opacity="0.85" stroke-width="1.7" stroke-linejoin="round">
+    <path d="M8 4h24v14C32 28 20 36 20 36S8 28 8 18Z" />
+    <path d="M20 12v12M14 18h12" stroke-linecap="round" />
+  </g>
+  <text x="44" y="29" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="23" font-weight="700"
+    letter-spacing="1.4" fill="#e8ebf2">UNIVO</text>
+</svg>

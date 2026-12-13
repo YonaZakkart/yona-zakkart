@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Flores Amarillas cover">
+  <title>Flores Amarillas</title>
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E0C46A" stop-opacity="0.3"/>
+      <stop offset="0.55" stop-color="#E0C46A" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#E0C46A" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+    <clipPath id="screen">
+      <rect x="800" y="184" width="360" height="272" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1280" height="640" fill="#0a0c11"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+
+  <g opacity="0.55">
+    <path d="M0 556 L1280 300" stroke="#E0C46A" stroke-opacity="0.16" stroke-width="1"/>
+    <path d="M0 604 L1280 348" stroke="#E0C46A" stroke-opacity="0.09" stroke-width="1"/>
+  </g>
+
+  <g>
+    <text x="72" y="342" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="66"
+      font-weight="700" letter-spacing="-2.5" fill="#e8ebf2">Flores Amarillas</text>
+
+    <g transform="translate(74 470)">
+      <rect width="46" height="46" rx="12" fill="none" stroke="#E0C46A" stroke-opacity="0.45"/>
+      <text x="23" y="31" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace"
+        font-size="16" fill="#E0C46A">FA</text>
+      <text x="66" y="31" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace" font-size="22"
+        letter-spacing="1.5" fill="#b7bfcd">YonaZakkart</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="800" y="184" width="360" height="272" rx="16" fill="#11151d" stroke="#E0C46A" stroke-opacity="0.35"/>
+    <path d="M800 216 v-16 h16" fill="none" stroke="#E0C46A" stroke-opacity="0.6" stroke-width="2"/>
+    <rect x="800" y="184" width="360" height="38" rx="16" fill="#161b25"/>
+    <rect x="800" y="206" width="360" height="16" fill="#161b25"/>
+    <line x1="800" y1="222" x2="1160" y2="222" stroke="#E0C46A" stroke-opacity="0.25"/>
+    <circle cx="826" cy="203" r="5" fill="#A05A5A"/>
+    <circle cx="844" cy="203" r="5" fill="#8F7518"/>
+    <circle cx="862" cy="203" r="5" fill="#5B9A6B"/>
+
+    <g clip-path="url(#screen)">
+      <text x="980" y="392" text-anchor="middle" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace"
+        font-size="156" font-weight="700" fill="#E0C46A" fill-opacity="0.18">FA</text>
+      <path d="M820 248 h44 M820 264 h104 M820 280 h72" stroke="#E0C46A" stroke-opacity="0.3" stroke-width="5"/>
+      <path d="M820 400 h128 M820 416 h76" stroke="#8d97aa" stroke-opacity="0.2" stroke-width="5"/>
+    </g>
+
+    <path d="M1160 456 v0" fill="none"/>
+    <path d="M1160 440 v16 h-16" fill="none" stroke="#E0C46A" stroke-opacity="0.6" stroke-width="2"/>
+  </g>
+</svg>

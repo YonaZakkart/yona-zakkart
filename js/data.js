@@ -1,0 +1,411 @@
+/* Content model for the portfolio. Edit here, not in the markup. */
+
+const CATEGORIES = [
+  {
+    id: "personal",
+    label: { en: "Personal", es: "Personal" },
+    blurb: {
+      en: "Own projects where I handle the whole thing: product, interface and code.",
+      es: "Proyectos propios donde llevo todo: producto, interfaz y código.",
+    },
+    color: "#5B8DEF",
+  },
+  {
+    id: "academic",
+    label: { en: "Academic", es: "Académico" },
+    blurb: {
+      en: "Coursework and labs that turned into something I could actually ship.",
+      es: "Trabajos y laboratorios de la carrera que terminaron siendo algo publicable.",
+    },
+    color: "#D8B54A",
+  },
+  {
+    id: "hackathon",
+    label: { en: "Hackathons", es: "Hackathons" },
+    blurb: {
+      en: "Built against a clock. Small scope, sharp decisions, something playable at the end.",
+      es: "Hecho contra reloj. Alcance corto, decisiones filosas y algo jugable al final.",
+    },
+    color: "#6FBF8A",
+  },
+  {
+    id: "games",
+    label: { en: "Games", es: "Juegos" },
+    blurb: {
+      en: "Interactive things: pixel art, game loops and a lot of manual state handling.",
+      es: "Cosas interactivas: pixel art, bucles de juego y bastante estado a mano.",
+    },
+    color: "#A08BF0",
+  },
+];
+
+const PROJECTS = [
+  {
+    id: "finexa",
+    title: "Finexa",
+    categories: ["personal"],
+    rank: { personal: 1 },
+    featured: true,
+    cover: "assets/covers/finexa-cover.svg",
+    status: "live",
+    role: "owner",
+    desc: {
+      en: "Personal finance PWA that works offline. Daily expenses, debts and an investment portfolio on IndexedDB, with lazy panels and cached formatters so switching tabs never stutters.",
+      es: "PWA de finanzas personales que funciona sin conexión. Gastos diarios, deudas y portafolio de inversión sobre IndexedDB, con paneles lazy y formateadores en caché para que cambiar de pestaña no tartamudee.",
+    },
+    tech: ["React 19", "TypeScript", "Vite", "Tailwind", "Zustand", "Dexie"],
+    demo: "https://finexa-zakkart.vercel.app/",
+    repo: "https://github.com/YonaZakkart/finexa",
+  },
+  {
+    id: "syntaxia",
+    title: "Syntaxia",
+    categories: ["personal"],
+    rank: { personal: 2 },
+    cover: "assets/covers/syntaxia-cover.svg",
+    status: "local",
+    role: "owner",
+    desc: {
+      en: "Coding practice platform with its own judge. Runs TypeScript, Python, C++, Java and JavaScript inside a Docker sandbox with no network, non-root user and CPU, memory and disk limits.",
+      es: "Plataforma de práctica de código con juez propio. Ejecuta TypeScript, Python, C++, Java y JavaScript en un sandbox Docker sin red, usuario no-root y límites de CPU, memoria y disco.",
+    },
+    tech: ["TypeScript", "Node.js", "PostgreSQL", "Redis", "Docker", "BullMQ"],
+    demo: null,
+    repo: "https://github.com/YonaZakkart/syntaxia",
+  },
+  {
+    id: "yzakkart-os",
+    title: "YZakkartOS",
+    categories: ["personal"],
+    rank: { personal: 3 },
+    cover: "assets/covers/yzakkart-os-cover.svg",
+    status: "live",
+    role: "owner",
+    desc: {
+      en: "A desktop inside the browser: windows, a terminal and a real shared blog on cloud SQLite. Posts, comments and reactions survive a reload with no server of my own.",
+      es: "Un escritorio dentro del navegador: ventanas, terminal y un blog real compartido sobre SQLite en la nube. Publicaciones, comentarios y reacciones sobreviven al recargar sin servidor propio.",
+    },
+    tech: ["TypeScript", "Vite", "libSQL / Turso", "Vercel"],
+    demo: "https://yzakkart-os.vercel.app",
+    repo: "https://github.com/YonaZakkart/yzakkart-os",
+  },
+  {
+    id: "agroalerta",
+    title: "AgroAlerta",
+    categories: ["academic"],
+    rank: { academic: 1 },
+    featured: true,
+    cover: "assets/covers/agroalerta-cover.svg",
+    status: "live",
+    role: "contributor",
+    desc: {
+      en: "Event-driven platform for agricultural risk in Morazán, El Salvador. Crosses crop viability, Open-Meteo climate data and farmer input so the alert arrives before the harvest is lost.",
+      es: "Plataforma orientada a eventos para riesgo agrícola en Morazán, El Salvador. Cruza viabilidad de cultivos, datos de Open-Meteo y lo que reporta el productor para avisar antes de perder la cosecha.",
+    },
+    tech: ["Angular", "Node.js", "Express", "Prisma", "MySQL", "Docker"],
+    demo: "https://agroalerta-sv-beta.vercel.app",
+    repo: "https://github.com/YonaZakkart/agroalerta-sv",
+  },
+  {
+    id: "speedrunners-lab",
+    title: "SpeedRunners Lab",
+    categories: ["academic"],
+    rank: { academic: 2 },
+    cover: "assets/covers/speedrunners-lab-cover.svg",
+    status: "local",
+    role: "owner",
+    desc: {
+      en: "An SRE lab: a deliberately slow platform taken from 99.9% of requests out of SLA to 3,209 req/s at 31 ms average and zero failures under 100 concurrent users. Cache, gzip, least_conn balancing and cAdvisor metrics.",
+      es: "Laboratorio de SRE: una plataforma deliberadamente lenta que pasó de 99.9% de peticiones fuera de SLA a 3,209 req/s con 31 ms de media y cero fallos bajo 100 usuarios concurrentes. Caché, gzip, balanceo least_conn y métricas de cAdvisor.",
+    },
+    tech: ["Nginx", "Python", "Docker", "cAdvisor", "ApacheBench"],
+    demo: null,
+    repo: "https://github.com/YonaZakkart/speedrunners-lab",
+  },
+  {
+    id: "flores-amarillas",
+    title: "Flores Amarillas",
+    categories: ["academic"],
+    rank: { academic: 3 },
+    cover: "assets/covers/flores-amarillas-cover.svg",
+    status: "live",
+    role: "owner",
+    desc: {
+      en: "Interactive garden of yellow flowers: plant with a tap, switch between night and golden hour, and share a dedication through a link that seeds the garden on arrival.",
+      es: "Jardín interactivo de flores amarillas: se planta con un toque, cambia entre noche y hora dorada, y comparte una dedicatoria por enlace que siembra el jardín al abrirlo.",
+    },
+    tech: ["Next.js 16", "React 19", "TypeScript", "SVG"],
+    demo: "https://yonazakkart.github.io/flores-amarillas/",
+    repo: "https://github.com/YonaZakkart/flores-amarillas",
+  },
+  {
+    id: "hanoi",
+    title: "Torre de Hanói",
+    categories: ["academic", "games"],
+    rank: { academic: 4, games: 4 },
+    cover: "assets/covers/hanoi-cover.svg",
+    status: "local",
+    role: "contributor",
+    desc: {
+      en: "Tower of Hanoi with two front ends: console and a Pygame GUI with pixel-art sprites. A team data-structures assignment carried from bare MVP to a finished product.",
+      es: "Torre de Hanói con dos frentes: consola y una GUI en Pygame con sprites pixel-art. Un trabajo colaborativo de estructuras de datos llevado de MVP a producto terminado.",
+    },
+    tech: ["Python", "Pygame-ce"],
+    demo: null,
+    repo: "https://github.com/YonaZakkart/hanoi-game",
+  },
+  {
+    id: "data-sleuth",
+    title: "DataSleuth",
+    categories: ["hackathon"],
+    rank: { hackathon: 1 },
+    featured: true,
+    cover: "assets/covers/data-sleuth-cover.svg",
+    status: "local",
+    role: "owner",
+    desc: {
+      en: "Hackathon MVP that turns a raw CSV into a report: column profiling, automatic charts, anomalies from Isolation Forest and plain-language insights. No code required from the user.",
+      es: "MVP de hackathon que convierte un CSV crudo en un reporte: perfilado de columnas, gráficas automáticas, anomalías con Isolation Forest e insights en lenguaje claro. Sin que el usuario escriba código.",
+    },
+    tech: ["Python", "Streamlit", "pandas", "scikit-learn", "Plotly"],
+    demo: "https://data-sleuth.streamlit.app/",
+    repo: "https://github.com/YonaZakkart/data-sleuth",
+  },
+  {
+    id: "merge-and-monsters",
+    title: "Merge & Monsters",
+    categories: ["hackathon"],
+    rank: { hackathon: 2 },
+    cover: "assets/covers/merge-and-monsters-cover.svg",
+    status: "live",
+    role: "owner",
+    desc: {
+      en: "Pixel-art dungeon crawler driven by live GitHub telemetry: every commit grants XP and every open issue spawns a monster scaled by severity and age. Closing one defeats it.",
+      es: "Dungeon crawler pixel-art alimentado por telemetría real de GitHub: cada commit da XP y cada issue abierto invoca un monstruo escalado por severidad y antigüedad. Cerrarlo lo derrota.",
+    },
+    tech: ["React", "TypeScript", "Zustand", "Vite", "Pixel art"],
+    demo: "https://merge-and-monsters.onrender.com/",
+    repo: "https://github.com/YonaZakkart/merge-and-monsters",
+  },
+  {
+    id: "low-budget-dungeon",
+    title: "Low Budget Dungeon",
+    categories: ["hackathon", "games"],
+    rank: { hackathon: 3, games: 2 },
+    cover: "assets/covers/low-budget-dungeon-cover.svg",
+    status: "live",
+    role: "owner",
+    desc: {
+      en: "A dungeon mini-RPG under 100 KB with one action: ENTER. Nine rooms, zero assets — sprites, palette and sound are generated in code, with no build step and no network.",
+      es: "Mini-RPG de mazmorra por debajo de 100 KB con una sola acción: ENTER. Nueve salas y cero assets: sprites, paleta y sonido se generan por código, sin build ni red.",
+    },
+    tech: ["HTML", "CSS", "JavaScript", "Web Audio"],
+    demo: "https://yonazakkart.github.io/low-budget-dungeon/",
+    repo: "https://github.com/YonaZakkart/low-budget-dungeon",
+  },
+  {
+    id: "ariadne",
+    title: "Ariadne",
+    categories: ["hackathon"],
+    rank: { hackathon: 4 },
+    cover: "assets/covers/ariadne-cover.svg",
+    status: "live",
+    role: "owner",
+    desc: {
+      en: "Study companion that turns a topic into a concept graph and uses AI to point at the gaps: follow the thread back to what you still don't understand.",
+      es: "Compañero de estudio que convierte un tema en un grafo de conceptos y usa IA para señalar los huecos: sigue el hilo hasta lo que todavía no entiendes.",
+    },
+    tech: ["Next.js 16", "React 19", "AI SDK", "Drizzle", "Neon", "Tailwind"],
+    demo: "https://ariadne-studio.vercel.app",
+    repo: "https://github.com/YonaZakkart/ariadne",
+  },
+  {
+    id: "ship-pulse",
+    title: "ShipPulse",
+    categories: ["hackathon"],
+    rank: { hackathon: 5 },
+    cover: "assets/covers/ship-pulse-cover.svg",
+    status: "live",
+    role: "owner",
+    desc: {
+      en: "Conversational reliability agent for freshly deployed apps: samples latency, inspects TLS and headers, returns a deterministic score and copyable fixes. Bilingual dashboard plus an ASI:One agent.",
+      es: "Agente conversacional de confiabilidad para apps recién desplegadas: mide latencia, revisa TLS y cabeceras, devuelve un score determinista y arreglos copiables. Dashboard bilingüe y agente en ASI:One.",
+    },
+    tech: ["Python", "FastAPI", "uAgents", "httpx", "Docker"],
+    demo: "https://huggingface.co/spaces/YonaZakkart/ship-pulse",
+    repo: "https://github.com/YonaZakkart/ship-pulse",
+  },
+  {
+    id: "whisker-match",
+    title: "Whisker Match",
+    categories: ["games"],
+    rank: { games: 1 },
+    featured: true,
+    cover: "assets/covers/whisker-match-cover.svg",
+    status: "live",
+    role: "owner",
+    desc: {
+      en: "Memory game built around collectible pixel-art cats: casual and challenge modes, a local match against the bot or a friend, achievements and board sizes that change the difficulty curve.",
+      es: "Juego de memoria con gatos pixel-art coleccionables: modos casual y reto, partida local contra el bot o un amigo, logros y tableros de distinto tamaño que cambian la curva de dificultad.",
+    },
+    tech: ["SolidJS", "TypeScript", "Vite", "Vitest"],
+    demo: "https://whisker-match.vercel.app",
+    repo: "https://github.com/YonaZakkart/whisker-match",
+  },
+  {
+    id: "yoro",
+    title: "Yoro",
+    categories: ["games"],
+    rank: { games: 3 },
+    cover: "assets/covers/yoro-cover.svg",
+    status: "live",
+    role: "owner",
+    desc: {
+      en: "A small robot that learns to make games in the browser: minigames, local memory and music in plain HTML, CSS and JavaScript. No frameworks, no build step.",
+      es: "Un robotito que aprende a crear juegos en el navegador: minijuegos, memoria local y música con HTML, CSS y JavaScript puro. Sin frameworks ni build.",
+    },
+    tech: ["HTML", "CSS", "JavaScript", "localStorage"],
+    demo: "https://yonazakkart.github.io/yoro/",
+    repo: "https://github.com/YonaZakkart/yoro",
+  },
+];
+
+const SERVICES = [
+  {
+    id: "web",
+    example: "finexa",
+    title: { en: "Web Development", es: "Desarrollo Web" },
+    desc: {
+      en: "Responsive interfaces built from the smallest screen up, with an eye on layout stability and real device performance.",
+      es: "Interfaces responsive construidas desde la pantalla más pequeña, cuidando estabilidad del layout y rendimiento real en dispositivo.",
+    },
+  },
+  {
+    id: "backend",
+    example: "syntaxia",
+    title: { en: "Backend & APIs", es: "Backend y APIs" },
+    desc: {
+      en: "APIs, data models and background work with Node.js, PostgreSQL and queues — including sandboxed execution when the app needs to run code.",
+      es: "APIs, modelos de datos y trabajo en segundo plano con Node.js, PostgreSQL y colas — incluyendo ejecución aislada cuando la app necesita correr código.",
+    },
+  },
+  {
+    id: "games",
+    example: "whisker-match",
+    title: { en: "Games & Interactive", es: "Juegos e Interactivos" },
+    desc: {
+      en: "Browser games where the game loop and state are written by hand, with the UI layer kept as thin as possible.",
+      es: "Juegos de navegador donde el bucle y el estado se escriben a mano, con la capa de UI lo más delgada posible.",
+    },
+  },
+  {
+    id: "edu",
+    example: "yoro",
+    title: { en: "Educational Software", es: "Software Educativo" },
+    desc: {
+      en: "Tools meant for a classroom: clear progression, forgiving feedback and progress that survives a closed tab.",
+      es: "Herramientas pensadas para el aula: progresión clara, retroalimentación amable y avance que sobrevive al cerrar la pestaña.",
+    },
+  },
+];
+
+const EDUCATION = [
+  {
+    id: "univo",
+    logo: "assets/logos/univo.svg",
+    logoAlt: "UNIVO",
+    title: { en: "Software Development Engineering", es: "Ingeniería en Desarrollo de Software" },
+    place: "Universidad de Oriente (UNIVO) · San Miguel",
+    period: { en: "2024 — Present", es: "2024 — Actualidad" },
+    desc: {
+      en: "5th cycle. Object-oriented programming, event-driven programming, data structures and web server management. Cycle project: AgroAlerta.",
+      es: "5.º ciclo. Programación orientada a objetos, programación orientada a eventos, estructuras de datos y gestión de servidores web. Proyecto del ciclo: AgroAlerta.",
+    },
+  },
+  {
+    id: "kodigo",
+    logo: "assets/logos/kodigo.svg",
+    logoAlt: "Kodigo",
+    title: { en: "Full Stack Developer Bootcamp", es: "Bootcamp Full Stack Developer" },
+    place: "Kodigo",
+    period: { en: "2026", es: "2026" },
+    desc: {
+      en: "Front end with React, REST API consumption and component state; then back end with Node.js and databases. Bootcamp projects: NextPost and Movie Searcher.",
+      es: "Front end con React, consumo de APIs REST y estado de componentes; luego back end con Node.js y bases de datos. Proyectos del bootcamp: NextPost y Movie Searcher.",
+    },
+  },
+];
+
+const CERTIFICATIONS = [
+  {
+    id: "linux-essentials",
+    name: { en: "Linux Essentials", es: "Linux Essentials" },
+    issuer: "Cisco",
+    date: { en: "Oct 2025", es: "Oct 2025" },
+    url: "",
+  },
+  {
+    id: "software-engineering",
+    name: {
+      en: "Software Engineering Fundamentals",
+      es: "Fundamentos de Ingeniería de Software",
+    },
+    issuer: "Platzi",
+    date: { en: "Dec 2025", es: "Dic 2025" },
+    url: "",
+  },
+  {
+    id: "git-github",
+    name: { en: "Git & GitHub", es: "Git y GitHub" },
+    issuer: "Platzi",
+    date: { en: "Apr 2026", es: "Abr 2026" },
+    url: "",
+  },
+];
+
+const EVENTS = [
+  {
+    id: "space-apps-2026",
+    name: "NASA Space Apps Challenge",
+    year: "2026",
+    role: { en: "Participant", es: "Participante" },
+    image: "assets/events/space-apps-2026.svg",
+    desc: {
+      en: "48-hour international hackathon organized by NASA. Team prototype built around open space data.",
+      es: "Hackathon internacional de 48 horas organizado por NASA. Prototipo en equipo construido con datos abiertos del espacio.",
+    },
+  },
+];
+
+const STACK_GROUPS = [
+  {
+    id: "backend",
+    label: { en: "Backend", es: "Backend" },
+    color: "#5B8DEF",
+    items: ["Node.js", "Prisma", "Zod", "Hono", "Express", "FastAPI"],
+  },
+  {
+    id: "frontend",
+    label: { en: "Frontend", es: "Frontend" },
+    color: "#D8B54A",
+    items: ["React", "Vite", "Tailwind", "Next.js", "React Router", "Angular"],
+  },
+  {
+    id: "languages",
+    label: { en: "Languages", es: "Lenguajes" },
+    color: "#6FBF8A",
+    items: ["TypeScript", "JavaScript", "Python", "HTML", "CSS", "Shell"],
+  },
+  {
+    id: "infra",
+    label: { en: "Infra", es: "Infraestructura" },
+    color: "#A08BF0",
+    items: ["Vercel", "Docker", "PostgreSQL", "MySQL", "Redis", "Nginx"],
+  },
+  {
+    id: "tools",
+    label: { en: "Tools", es: "Herramientas" },
+    color: "#5BBFD0",
+    items: ["Git", "Vitest", "Biome", "GitHub Actions", "pnpm", "ESLint"],
+  },
+];

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="40" viewBox="0 0 150 40" role="img" aria-label="Kodigo">
+  <title>Kodigo</title>
+  <g fill="none" stroke="#d8b54a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+    stroke-opacity="0.9">
+    <path d="M16 8 5 20l11 12" />
+    <path d="M28 8l11 12-11 12" />
+  </g>
+  <text x="50" y="29" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="24" font-weight="700"
+    letter-spacing="-0.6" fill="#e8ebf2">kodigo</text>
+  <circle cx="140" cy="25" r="2.6" fill="#d8b54a" />
+</svg>
